@@ -83,7 +83,7 @@ services:
         "--workers",
         "${BACKEND_WORKERS:-2}",
         "--proxy-headers",
-        "--forwarded-for-ips=*",
+        "--forwarded-allow-ips=*",
       ]
     environment:
       APP_ENV: production
