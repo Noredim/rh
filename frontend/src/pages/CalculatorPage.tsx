@@ -819,6 +819,27 @@ export function CalculatorPage() {
             <strong>{model.allow_overtime ? 'Autorizadas' : 'Não'}</strong>
           </div>
         </div>
+        <div className="mt-3 grid grid-cols-4 gap-2 border-t border-slate-200 pt-3 text-xs">
+          <div className="rounded-lg border border-emerald-300 bg-emerald-50 px-3 py-2">
+            <div className="text-[10px] font-bold uppercase tracking-wide text-emerald-800">Entrada</div>
+            <div className="text-base font-bold text-slate-900">{shiftStart || '—'}</div>
+          </div>
+          <div className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-2">
+            <div className="text-[10px] font-bold uppercase tracking-wide text-amber-800">Intervalo Início</div>
+            <div className="text-base font-bold text-slate-900">{breakStart || 'Sem intervalo'}</div>
+          </div>
+          <div className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-2">
+            <div className="text-[10px] font-bold uppercase tracking-wide text-amber-800">Intervalo Fim</div>
+            <div className="text-base font-bold text-slate-900">{breakEnd || '—'}</div>
+          </div>
+          <div className="rounded-lg border border-sky-300 bg-sky-50 px-3 py-2">
+            <div className="text-[10px] font-bold uppercase tracking-wide text-sky-800">Saída</div>
+            <div className="text-base font-bold text-slate-900">
+              {shiftEnd || '—'}
+              {shiftEndOffset === 1 ? ' (+1)' : ''}
+            </div>
+          </div>
+        </div>
       </div>
 
       {/* Top Header Card: Normative Parameters & Period */}
